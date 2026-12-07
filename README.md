@@ -95,7 +95,7 @@ Trabajo con datos desde el lado de los sistemas: validación y conciliación con
 ## 📬 Contacto
 
 - 📧 Correo: cristian.acevedo7@gmail.com
-- 💼 LinkedIn: [TU-PERFIL](https://www.linkedin.com/in/TU-PERFIL)
+- 💼 LinkedIn:(https://www.linkedin.com/in/cristianacevedocv/)
 - 🌐 Sitio web: [cristianacevedo.github.io](https://cristianacevedo.github.io)
 
 ---
