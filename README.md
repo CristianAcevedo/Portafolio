@@ -37,8 +37,9 @@ Trabajo con datos desde el lado de los sistemas: validación y conciliación con
 
 | Proyecto | Estado | Área | Herramientas | Descripción |
 | -------- | ------ | ---- | ------------ | ----------- |
-| 🛒 [FreshMart](https://github.com/CristianAcevedo/NOMBRE-DEL-REPO) | 🚧 En desarrollo | Segmentación de clientes | Python, Pandas, Scikit-learn | Segmentación de clientes a partir de datos transaccionales usando la metodología RFM (recencia, frecuencia y valor monetario) y clustering. |
 | 🏦 [Bank Marketing: EDA](https://github.com/CristianAcevedo/NOMBRE-DEL-REPO) | 📝 Próximamente | Limpieza y EDA | Python, Pandas, Matplotlib, Seaborn | Análisis exploratorio de una campaña de marketing de un banco: qué perfiles de clientes contratan un depósito a plazo, limpieza de datos y conclusiones de negocio. |
+
+| 🛒 [FreshMart](https://github.com/CristianAcevedo/NOMBRE-DEL-REPO) | 🚧 En desarrollo | Segmentación de clientes | Python, Pandas, Scikit-learn | Segmentación de clientes a partir de datos transaccionales usando la metodología RFM (recencia, frecuencia y valor monetario) y clustering. |
 
 ---
 
@@ -95,7 +96,7 @@ Trabajo con datos desde el lado de los sistemas: validación y conciliación con
 ## 📬 Contacto
 
 - 📧 Correo: cristian.acevedo7@gmail.com
-- 💼 LinkedIn:(https://www.linkedin.com/in/cristianacevedocv/)
+- 💼 LinkedIn:[Perfil](https://www.linkedin.com/in/cristianacevedocv/)
 - 🌐 Sitio web: [cristianacevedo.github.io](https://cristianacevedo.github.io)
 
 ---
